@@ -33,7 +33,7 @@ int sequencia_valida (Carta a, Carta b){
     int vb = valor_numerico(b);
     int na = get_naipe (a);
     int nb = get_naipe (b);
-    return (na == nb) & (va == vb - 1);
+    return (na == nb) && (va == vb - 1);
 }
 
 
